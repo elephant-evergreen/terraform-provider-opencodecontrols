@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions are welcome. Write public documentation, examples, diagnostics, issues, pull requests, and commit messages in English, and run `mise run check` before opening a pull request.
+Contributions are welcome. Write public documentation, examples, diagnostics, issues, pull requests, and commit messages in English, and run `mise run check:finish` before opening a pull request.
 
 ## Public information
 
