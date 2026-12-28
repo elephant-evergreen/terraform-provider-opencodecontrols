@@ -17,5 +17,5 @@ state. Import only reads metadata. Protect state and saved plans accordingly.
 
 ## Development
 
-Install the pinned tools with `mise install` and run `mise run check`.
+Install the pinned tools with `mise install`. Run `mise run check` for the daily formatting, module, vet, and test check, and `mise run check:finish` before pushing or publishing for builds, vulnerability checks, examples, and generated documentation.
 See [RELEASE.md](RELEASE.md) for signed releases and Registry verification.
